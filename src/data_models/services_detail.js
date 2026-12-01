@@ -26,35 +26,35 @@ export const serviceInfo = [
     image: img1,
     title: "ENERGY PLANNING & AUDIT",
     description:
-      "Our Energy Planning & Audit services provide comprehensive assessments of your energy consumption and efficiency. We conduct thorough audits of your current energy usage, identify areas of inefficiency, and develop customized plans to optimize energy consumption and reduce costs. By implementing energy-saving measures and leveraging the latest technologies, we help you achieve greater efficiency and sustainability in your energy usage.",
+      "Our Energy Planning & Audit services provide comprehensive assessments of your energy consumption and efficiency. We conduct thorough audits of your current energy usage, identify areas of inefficiency, and develop customised plans to optimise energy consumption and reduce costs. By implementing energy-saving measures and leveraging the latest technologies, we help you achieve greater efficiency and sustainability in your energy usage.",
   },
   {
     id: 2,
     image: img2,
     title: "ENERGY ADVISORY",
     description:
-      "Navigating the complex landscape of energy regulations, policies, and market dynamics can be daunting. Our Energy Advisory services offer expert guidance and consultation to help you make informed decisions about your energy investments. We provide strategic advice tailored to your specific needs, helping you navigate regulatory requirements, assess market trends, and identify opportunities for growth and optimization in the energy sector.",
+      "Navigating the complex landscape of energy regulations, policies, and market dynamics can be daunting. Our Energy Advisory services offer expert guidance and consultation to help you make informed decisions about your energy investments. We provide strategic advice tailored to your specific needs, helping you navigate regulatory requirements, assess market trends, and identify opportunities for growth and optimisation in the energy sector.",
   },
   {
     id: 3,
     image: img3,
     title: "MINI-GRID DESIGN",
     description:
-      "Our Mini-grid Design services are tailored to meet the unique energy needs of off-grid or underserved communities, businesses, and industries. We specialize in designing and implementing customized mini-grid solutions that provide reliable and sustainable energy access. From site assessment and system design to installation and maintenance, we deliver turnkey solutions that empower communities with access to clean and affordable energy.",
+      "Our Mini-grid Design services are tailored to meet the unique energy needs of off-grid or underserved communities, businesses, and industries. We specialise in designing and implementing customised mini-grid solutions that provide reliable and sustainable energy access. From site assessment and system design to installation and maintenance, we deliver turnkey solutions that empower communities with access to clean and affordable energy.",
   },
   {
     id: 4,
     image: img4,
     title: "CLEAN COOKING SOLUTIONS",
     description:
-      "Traditional cooking methods can have significant environmental and health impacts. Our Clean Cooking Solutions offer innovative technologies and alternative cooking fuels to promote healthier and more environmentally friendly cooking practices. From e-cooking, clean cookstoves to biogas digesters, we provide solutions that reduce indoor air pollution, minimize deforestation, and improve livelihoods in communities around the world.",
+      "Traditional cooking methods can have significant environmental and health impacts. Our Clean Cooking Solutions offer innovative technologies and alternative cooking fuels to promote healthier and more environmentally friendly cooking practices. From e-cooking, clean cookstoves to biogas digesters, we provide solutions that reduce indoor air pollution, minimise deforestation, and improve livelihoods in communities around the world.",
   },
   {
     id: 5,
     image: img5,
     title: "ENERGY SYSTEMS DESIGN & DEVELOPMENT",
     description:
-      "Our Energy Systems Design and Development services encompass the full lifecycle of energy infrastructure projects, from conceptualization and design to implementation and optimization. Whether you're integrating renewable energy sources, implementing energy storage solutions, or deploying smart grid technologies, we leverage our expertise to design and develop resilient and efficient energy systems that meet your specific requirements and goals.",
+      "Our Energy Systems Design and Development services encompass the full lifecycle of energy infrastructure projects, from conceptualisation and design to implementation and optimisation. Whether you're integrating renewable energy sources, implementing energy storage solutions, or deploying smart grid technologies, we leverage our expertise to design and develop resilient and efficient energy systems that meet your specific requirements and goals.",
   },
   {
     id: 6,
