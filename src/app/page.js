@@ -15,7 +15,7 @@ import HomeHeroCarousel from "../components/hero/home-hero-carousel";
 import { FaLocationDot } from "react-icons/fa6";
 import microsoftLogo from "@/public/images/home/logos_microsoft-teams.png";
 import scientific from "@/public/images/home/Scientific_2.png";
-import aicceesLogo from "@/public/images/aicess/aicess_aicess.png";
+import upcomingEventsImg from "@/public/images/home/aiccees2027-flyer.jpg";
 
 export default function Home() {
   return (
@@ -46,12 +46,12 @@ export default function Home() {
             <div className="w-full md:w-3/4 ptag ">
               <p className="ptag text-justify">
                 At Tovero Energy Ltd, our mission is to empower futures through
-                sustainable energy solutions. As international organizations and
+                sustainable energy solutions. As international organisations and
                 countries seek innovative approaches to transition to cleaner
                 and more sustainable energy, Tovero Energy emerges as a striving
                 partner. We spearhead discussions and initiatives aimed at
                 developing resilient energy systems capable of meeting the
-                growing demand for energy while prioritizing cleanliness and
+                growing demand for energy while prioritising cleanliness and
                 sustainability.
               </p>
               <br />
@@ -324,7 +324,7 @@ export default function Home() {
                         },
                         {
                           title: "Take Action",
-                          description: "Organize one clean cooking awareness activity in your community"
+                          description: "Organise one clean cooking awareness activity in your community"
                         }
                       ].map((item, index) => (
                         <li key={index} className="flex items-start gap-4">
@@ -399,16 +399,14 @@ export default function Home() {
           <div className="flex lg:flex-row flex-col justify-between ">
             <div className="w-full lg:w-[48%] mt-0 md:mt-4 order-2 lg:order-1">
               <div className="hidden md:block">
-                <div className="bg-cardbg rounded-md flex items-center justify-center p-10">
-                  <Image
-                    src={aicceesLogo}
-                    alt="AICCEES logo"
-                    className="w-full max-w-[320px] h-auto"
-                  />
-                </div>
+                <Image
+                  src={upcomingEventsImg}
+                  alt="AICCEES 2027 Call for Abstract / Paper Submission flyer"
+                  className="w-full h-auto"
+                />
                 <div className="flex flex-col md:flex-row items-center md:items-start md:justify-between py-4 border-b-2 border-gray-400 text-sm">
                   <p>
-                    Organized by:{" "}
+                    Organised by:{" "}
                     <span className="text-red-600">Tovero Energy Ltd.</span>
                   </p>
                   <div className="flex items-center gap-2 text-sm">
@@ -452,16 +450,14 @@ export default function Home() {
             </div>
             <div className="w-full md:w-[48%] mt-4 order-1 lg:order-2">
               <div className="block md:hidden">
-                <div className="bg-cardbg rounded-md flex items-center justify-center p-10">
-                  <Image
-                    src={aicceesLogo}
-                    alt="AICCEES logo"
-                    className="w-full max-w-[320px] h-auto"
-                  />
-                </div>
+                <Image
+                  src={upcomingEventsImg}
+                  alt="AICCEES 2027 Call for Abstract / Paper Submission flyer"
+                  className="w-full h-auto"
+                />
                 <div className="flex flex-col md:flex-row items-center md:items-start md:justify-between py-4 border-b-2 border-gray-400 text-sm">
                   <p>
-                    Organized by:{" "}
+                    Organised by:{" "}
                     <span className="text-red-600">Tovero Energy Ltd.</span>
                   </p>
                   <div className="flex items-center gap-2 text-sm">
@@ -482,7 +478,7 @@ export default function Home() {
                     <Image src={scientific} alt="Scientific.net" />
                   </div>
                   <p className="font-bold mb-2">
-                    Submission Portal Opens
+                    Abstract / Paper Submission Opens
                   </p>
                   <p className="text-sm">
                     Effective collaboration between academia and industry is
@@ -509,7 +505,7 @@ export default function Home() {
                     <Image src={scientific} alt="Scientific.net" />
                   </div>
                   <p className="font-bold mb-2">
-                    Deadline for Research Paper Submission
+                    Deadline for Abstract / Research Paper Submission
                   </p>
                   <p className="text-sm">
                     Effective collaboration between academia and industry is
@@ -534,7 +530,7 @@ export default function Home() {
                 </div>
                 <div className="w-[65%] md:w-[70%]">
                   <div className="flex gap-3 items-center mb-1">
-                    <p className="text-sm">Organized by:</p>
+                    <p className="text-sm">Organised by:</p>
                     <p className="text-redtext text-sm font-bold">
                       Tovero Energy Ltd.
                     </p>
@@ -543,7 +539,7 @@ export default function Home() {
                   <p className="text-sm">
                     The conference will feature industry leaders, experts,
                     researchers, government agencies, regulators, multilateral
-                    organizations, industry bodies, and more in the field of
+                    organisations, industry bodies, and more in the field of
                     clean energy and energy storage.
                   </p>
                 </div>

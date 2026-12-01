@@ -19,7 +19,7 @@ export const upcomingEvents = [
   },
   {
     date: "September 24 & 25, 2026",
-    top: "Organized by:",
+    top: "Organised by:",
     header: "Abstract/Full Paper Submission",
     body: "Effective collaboration between academia and industry is necessary to create a sustainable and transformative win-win situation for all stakeholders. ",
     bottom: "MAKE SUBMISSIONS TO: aiccees@uniport.edu.ng",
