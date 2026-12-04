@@ -12,13 +12,13 @@ const home_services = [
         id: 1,
         image: serv1,
         title: "Energy Planning & Audit",
-        description: "Tailored energy planning and auditing services to optimize energy consumption and save costs."
+        description: "Tailored energy planning and auditing services to optimise energy consumption and save costs."
     },
     {
         id: 2,
         image: serv2,
         title: "Mini-grid Design",
-        description: "Customized design and implementation of mini-grid solutions for reliable and sustainable energy access."
+        description: "Customised design and implementation of mini-grid solutions for reliable and sustainable energy access."
     },
     {
         id: 3,
